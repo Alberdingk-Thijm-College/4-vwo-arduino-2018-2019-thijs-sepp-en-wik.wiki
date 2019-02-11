@@ -1,2 +1,1 @@
-Welcome to the 4-vwo-arduino-2018-2019-thijs-sepp-en-wik wiki!
-hoi
+Hello Sir, It's je boy WIKI. You want some. What the damn hell
