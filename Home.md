@@ -1,1 +1,3 @@
-Hello Sir, It's je boy WIKI. You want some. What the damn hell
+Hierboven ziet u een foto van een kruising. Op een kruising heb je vaak en probleem wie nou voor mag gaan. Dit gaan we oplossen door er stoplichten neer te zetten. We leggen uit hoe de stoplichten werken. Je hebt een normaal stoplicht voor de auto's, voetgangersstoplicht en een buslijn (werkt bij de normale stoplichten voor auto's). 
+
+Op dit plaatje zie je dat het stoplicht bij nummer vier aanstaat. Je ziet ook dat de rest van de stoplichten op rood staan. Hierdoor kan de auto bij nummer 4 rustig verder rijden
