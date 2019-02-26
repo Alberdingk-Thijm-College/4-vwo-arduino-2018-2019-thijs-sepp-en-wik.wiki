@@ -1,2 +1,2 @@
-Dit zijn de Pinouts:
-
+De verschillende pinouts staan in de mapjes met de bijbehorende code:
+De pinout van de opdrachten staan in mapjes met de naam van de opdracht. Dus bijvoorbeeld: de pinout van de basisopdracht staat in het mapje "basisopdracht".
