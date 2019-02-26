@@ -1,0 +1,2 @@
+Dit zijn de Pinouts:
+
